@@ -62,10 +62,10 @@ class AppTheme extends _$AppTheme {
       colorScheme: ColorScheme.fromSeed(
         seedColor: _settings.accent,
         primary: _settings.accent,
-        surface: _settings.darkTheme ? Colors.black : const Color(0xFF11110E),
+        surface: _settings.darkTheme ? Colors.black : const Color(0xFF121212),
         surfaceContainer: _settings.darkTheme
             ? const Color(0xFF0A0A0A)
-            : const Color(0xFF1E1E1E),
+            : const Color(0xFF181818),
         brightness: Brightness.dark,
       ),
     );
@@ -185,10 +185,10 @@ class AppTheme extends _$AppTheme {
         primary: primary,
         onPrimary: Colors.white,
         tertiary: _settings.vibrantAccent(colors.$2),
-        surface: _settings.darkTheme ? Colors.black : const Color(0xFF11110E),
+        surface: _settings.darkTheme ? Colors.black : const Color(0xFF121212),
         surfaceContainer: _settings.darkTheme
             ? const Color(0xFF0A0A0A)
-            : const Color(0xFF1E1E1E),
+            : const Color(0xFF181818),
         brightness: Brightness.dark,
       ),
     );

@@ -148,10 +148,10 @@ abstract final class AppDefaults {
   // SECTION 3: THEME, UI & DISPLAY DEFAULTS
   // ===========================================================================
   static const String language = 'en';
-  static const bool darkTheme = true;
+  static const bool darkTheme = false;
   static const bool enableDynamicTheming = false;
-  static const bool saveDynamicColor = true;
-  static const int accentColor = 0xFFFFFFFF; // Default White
+  static const bool saveDynamicColor = false;
+  static const int accentColor = 0xFF1DB954; // Spotify Green
   static const double defaultAccentVibrancy = 0.3;
   static const bool disableBlur = true;
   static const bool alwaysBlurSheets = false;
@@ -168,7 +168,7 @@ abstract final class AppDefaults {
   static const bool segmentedUtilityButtons = false;
   static const bool playerLyricLine = true;
   static const String playerLyricLineTransition = 'cube';
-  static const String playerStyle = 'arc';
+  static const String playerStyle = 'linear';
   static const bool playerStyleAccent = false;
   static const bool cardBlackBackground = false;
   static const bool cardAccentBackground = false;
@@ -242,7 +242,7 @@ abstract final class AppDefaults {
   static const bool enableLyricsGradient = true;
   static const bool ambientColorBackground = true;
   static const String lyricsAlignment = 'auto';
-  static const bool dynamicAccentColor = true;
+  static const bool dynamicAccentColor = false;
   static const String lyricsSyncStyle = 'char';
   static const String lyricsStyle = 'classic';
   static const int defaultLyricsOffsetMs = 200;
@@ -265,7 +265,7 @@ abstract final class AppDefaults {
   static const bool progressWaveFromStart = false;
   static const bool progressFreezeWhenPaused = false;
   static const bool progressGrowThumbOnDrag = true;
-  static const bool disableSquiggle = false;
+  static const bool disableSquiggle = true;
   static const bool disableAnimatedDuration = false;
 
   // ===========================================================================
@@ -296,12 +296,12 @@ abstract final class AppDefaults {
   static const bool includeSystemAndMessagingAudio = false;
   static const bool onlineEnabled = true;
   static const bool onlineDisclaimerAccepted = false;
-  static const String onlineQualityWifi = 'high';
-  static const String onlineQualityMobile = 'normal';
+  static const String onlineQualityWifi = 'normal';
+  static const String onlineQualityMobile = 'low';
   static const bool onlineCachePlayed = true;
-  static const bool onlineCachePlayedOnMobile = true;
-  static const bool onlinePreload = true;
-  static const bool onlinePreloadOnMobile = true;
+  static const bool onlineCachePlayedOnMobile = false;
+  static const bool onlinePreload = false;
+  static const bool onlinePreloadOnMobile = false;
   static const int onlineCacheLimitMB = 5120;
   static const bool onlinePreferLocal = true;
   static const String onlineDownloadQuality = 'high';
@@ -317,7 +317,7 @@ abstract final class AppDefaults {
   // ===========================================================================
   // SECTION 10: ANIMATED ARTWORK DEFAULTS (LocalJsonStore)
   // ===========================================================================
-  static const String animatedArtworkMode = 'always';
+  static const String animatedArtworkMode = 'off';
   static const bool animatedArtworkImmersiveBackground = false;
   static const bool animatedArtworkAnimateAlbumCover = true;
   static const bool animatedArtworkAmbientGlow = false;
